@@ -3,7 +3,7 @@ import './banner.css'
 interface Banner{
     title: string
 }
-
+//"qweqewe"
 function Banner({title}:Banner){
 
     return(
